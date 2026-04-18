@@ -1,0 +1,15 @@
+/Users/emeliehalgh/Downloads/SmartHomeHubG/bin/Debug/net8.0/SmartHomeHubG
+/Users/emeliehalgh/Downloads/SmartHomeHubG/bin/Debug/net8.0/SmartHomeHubG.deps.json
+/Users/emeliehalgh/Downloads/SmartHomeHubG/bin/Debug/net8.0/SmartHomeHubG.runtimeconfig.json
+/Users/emeliehalgh/Downloads/SmartHomeHubG/bin/Debug/net8.0/SmartHomeHubG.dll
+/Users/emeliehalgh/Downloads/SmartHomeHubG/bin/Debug/net8.0/SmartHomeHubG.pdb
+/Users/emeliehalgh/Downloads/SmartHomeHubG/obj/Debug/net8.0/SmartHomeHubG.GeneratedMSBuildEditorConfig.editorconfig
+/Users/emeliehalgh/Downloads/SmartHomeHubG/obj/Debug/net8.0/SmartHomeHubG.AssemblyInfoInputs.cache
+/Users/emeliehalgh/Downloads/SmartHomeHubG/obj/Debug/net8.0/SmartHomeHubG.AssemblyInfo.cs
+/Users/emeliehalgh/Downloads/SmartHomeHubG/obj/Debug/net8.0/SmartHomeHubG.csproj.CoreCompileInputs.cache
+/Users/emeliehalgh/Downloads/SmartHomeHubG/obj/Debug/net8.0/SmartHomeHubG.sourcelink.json
+/Users/emeliehalgh/Downloads/SmartHomeHubG/obj/Debug/net8.0/SmartHomeHubG.dll
+/Users/emeliehalgh/Downloads/SmartHomeHubG/obj/Debug/net8.0/refint/SmartHomeHubG.dll
+/Users/emeliehalgh/Downloads/SmartHomeHubG/obj/Debug/net8.0/SmartHomeHubG.pdb
+/Users/emeliehalgh/Downloads/SmartHomeHubG/obj/Debug/net8.0/SmartHomeHubG.genruntimeconfig.cache
+/Users/emeliehalgh/Downloads/SmartHomeHubG/obj/Debug/net8.0/ref/SmartHomeHubG.dll
